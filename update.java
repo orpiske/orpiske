@@ -3,6 +3,7 @@
 //DEPS io.quarkus:quarkus-bom:${quarkus.version:3.33.2}@pom
 //DEPS io.quarkus:quarkus-qute
 //DEPS com.apptasticsoftware:rssreader:3.9.3
+//DEPS org.jsoup:jsoup:1.22.1
 //DEPS io.quarkus:quarkus-rest-client
 //DEPS io.quarkus:quarkus-rest-client-jackson
 
@@ -25,6 +26,7 @@ import jakarta.inject.Inject;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.QueryParam;
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
+import org.jsoup.Jsoup;
 
 @QuarkusMain
 public class update implements QuarkusApplication {
@@ -44,12 +46,13 @@ public class update implements QuarkusApplication {
         Stream<Item> rssFeed = reader.read(feedUrl);
 
         sorted.addAll(rssFeed.limit(limit).collect(Collectors.toList()));
-        sorted
-            .stream()
-            .forEach(i ->
-                System.out.println("Item = " + i.getDescription().toString())
-            );
-        // System.out.println("rss feed sorted = " + );
+        for (Item post : sorted) {
+            // RSS Reader falls back to the HTML body when the description is empty.
+            var body = Jsoup.parseBodyFragment(post.getDescription().orElse("")).body();
+            body.select("a:matchesOwn(^Keep reading$)").remove();
+            String summary = body.text().replaceFirst("[.]+$", "");
+            post.setDescription(summary);
+        }
         return sorted;
     }
 
