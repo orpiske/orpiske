@@ -40,11 +40,11 @@ https://orpiske.net/posts/getting-started-with-amaru-light/[Read further^]
 
 ## ✍️ Postagens recentes em Português:
 
-Migrando do WordPress para o Quarkus Roq (2026-06-06)::
-Um relato prático sobre o que foi necessário para mover este site do WordPress para o Quarkus Roq, do dump SQL até aliases, feeds e páginas de tags....
-+
-https://angusyoung.org/posts/migrando-do-wordpress-para-o-quarkus-roq/[Read further^]
 DevConf.CZ está quase aí (2026-06-16)::
 Em dois dias a DevConf.CZ volta a Brno com talks sobre Linux, IA, open source, desenvolvimento e outros temas da pilha....
 +
 https://angusyoung.org/posts/devconf-cz-est-quase-a/[Read further^]
+Primeiros passos com o Amaru Light (2027-12-29)::
+<p></p><div style="margin-top: 50px; font-style: italic;"><strong><a href="https://angusyoung.org/posts/primeiros-passos-com-o-amaru-light/">Keep reading</a>.</strong></div><br /> <br />...
++
+https://angusyoung.org/posts/primeiros-passos-com-o-amaru-light/[Read further^]
