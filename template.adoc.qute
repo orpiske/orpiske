@@ -19,17 +19,21 @@ image:https://github.com/maxandersen/maxandersen/workflows/Update%20README/badge
 ## ✍️ Most recent blog posts in English:
 
 {#for post in postsEn}
-{post.title.get()} ({post.pubDateZonedDateTime.get().format('YYYY-MM-dd')})::
-{#if post.description.isPresent()}{post.description.get()}...{/if}
+{post.title.get()} ({post.pubDateZonedDateTime.get().format('yyyy-MM-dd')})::
+{#if post.description.isPresent() && !post.description.get().contains('Keep reading')}
+{post.description.get()}...
 +
+{/if}
 {post.link.get()}[Read further^]
 {/for}
 
 ## ✍️ Postagens recentes em Português:
 
 {#for post in postsPt}
-{post.title.get()} ({post.pubDateZonedDateTime().get().format('YYYY-MM-dd')})::
-{#if post.description.isPresent()}{post.description.get()}...{/if}
+{post.title.get()} ({post.pubDateZonedDateTime().get().format('yyyy-MM-dd')})::
+{#if post.description.isPresent() && !post.description.get().contains('Keep reading')}
+{post.description.get()}...
 +
+{/if}
 {post.link.get()}[Read further^]
 {/for}
