@@ -29,14 +29,14 @@ He maintains a professional profile on https://www.linkedin.com/in/orpiske/[Link
 
 ## ✍️ Most recent blog posts in English:
 
-Building a GitHub Coding Bot with botdo and Apitomy Axiom (2026-08-28)::
-How to create a GitHub coding bot using botdo and Apitomy Axiom....
-+
-https://orpiske.net/posts/building-a-github-coding-bot-with-botdo-and-apitomy-axiom/[Read further^]
 Midnight Saci: an AI test engineer, built in a week with coding agents (2026-10-24)::
 Introducing Midnight Saci, an AI test engineer that runs Markdown test plans and records the evidence behind every verdict....
 +
 https://orpiske.net/posts/midnight-saci-an-ai-test-engineer-built-in-a-week-with-coding-agents/[Read further^]
+Getting started with Amaru Light (2027-12-29)::
+<p></p><div style="margin-top: 50px; font-style: italic;"><strong><a href="https://orpiske.net/posts/getting-started-with-amaru-light/">Keep reading</a>.</strong></div><br /> <br />...
++
+https://orpiske.net/posts/getting-started-with-amaru-light/[Read further^]
 
 ## ✍️ Postagens recentes em Português:
 
